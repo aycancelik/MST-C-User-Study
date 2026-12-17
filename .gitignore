@@ -216,3 +216,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# participant-level analysis output (public repo)
+outputs/pilot_analysis/
